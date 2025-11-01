@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Неуронске Мреже - Заштита Информационих Система</title>
+    <style>
+        /* Основни стилови */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Хеадер */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Навигација */
+        nav {
+            background-color: #34495e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav li {
+            margin: 0;
+        }
+        
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #2c3e50;
+        }
+        
+        /* Главни садржај */
+        main {
+            padding: 3rem 0;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+           
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #eee;
+        }
+        
+        h3 {
+            color: #3498db;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Галерија */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .image-placeholder {
+            background-color: #ecf0f1;
+            border-radius: 8px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        /* Футер */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        /* Респонзивност */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        #dve-slike img{   
+            flex: 1; /* Each image takes equal space */
+            min-width: 300px; /* Prevents squashing */
+            max-width: 48%; /* Prevents getting too wide */
+            height: auto; /* Maintain aspect ratio */
+            background-color: #ecf0f1;
+            border-radius: 8px;
+            color: #7f8c8d;
+        }
+
+        #dve-slike {
+            display: flex;
+            justify-content: space-between;
+                    
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Неуронске Мреже</h1>
+            <p>Заштита Информационих Система</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#uvod">Увод</a></li>
+                <li><a href="#osnove">Основе</a></li>
+                <li><a href="#vrste">Врсте</a></li>
+                <li><a href="#primena">Примена</a></li>
+                <li><a href="#bezbednost">Безбедност</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section id="uvod">
+            <h2>Увод у Неуронске Мреже</h2>
+            <p>Неуронске мреже су рачунарски системи инспирисани биолошким неуронским мрежама које чине мозак животиња. Ове вештачке неуронске мреже се користе за препознавање образаца, класификацију података, предвиђање и доношење одлука на основу сложених података.</p>
+            <p>У контексту заштите информационих система, неуронске мреже имају значајну улогу у детекцији претњи, препознавању необичних образаца у мрежном саобраћају и спречавању кiber напада.</p>
+        </section>
+        <section id="dve-slike">
+            <img src="1.webp" alt="Neurons in human brain">
+
+            <img src="61926f0b2c.png" alt="Neural network">
+        </section>
+        <section id="osnove">
+            <h2>Основе Неуронских Мрежа</h2>
+            <p>Свака неуронска мрежа се састоји од:</p>
+            <ul>
+                <li><strong>Неурони:</strong> Основни процесни елементи који примају улазне податке, врше прорачуне и шаљу излазне податке.</li>
+                <li><strong>Слојеви:</strong> Групе неурона организоване у улазне, скривене и излазне слојеве.</li>
+                <li><strong>Тежине:</strong> Параметри који одређују јачину везе између неурона.</li>
+                <li><strong>Функције активације:</strong> Математичке функције које одређују излаз неурона на основу улаза.</li>
+            </ul>
+            <p>Процес обучавања неуронске мреже укључује подешавање тежина на основу грешке предвиђања, користећи алгоритме попут backpropagation-а.</p>
+        </section>
+        <section id="dve-slike">
+
+            <img src="aneuron1.png" alt="Artificial neuron">
+            <img src="443d25218a81e4bd8bac8d954c866a1b.png" alt="Activation functions">
+        </section>
+        <section id="vrste">
+            <h2>Врсте Неуронских Мрежа</h2>
+            <h3>Феедфорвард Неуронске Мреже</h3>
+            <p>Најједноставнији тип неуронских мрежа где информације тече само у једном смеру - од улазног ка излазном слоју.</p>
+            
+            <h3>Конволуционе Неуронске Мреже (CNN)</h3>
+            <p>Специјализоване за обраду визуелних података, користе конволуционе слојеве за екстракцију карактеристика из слика.</p>
+            
+            <h3>Рекурентне Неуронске Мреже (RNN)</h3>
+            <p>Дизајниране за обраду секвенцијалних података, имају способност памћења претходних улаза захваљујући петљама у мрежи.</p>
+            
+            <h3>Генеративни Адверзаријски Мреже (GAN)</h3>
+            <p>Састоје се од две мреже које се такмиче једна против друге - генератор креира нове податке, а дискриминатор их оцењује.</p>
+        </section>
+        <section id="dve-slike">
+
+            <img src="graphique-convolutional-neural-network.png" alt="CNN">
+            <img src="The-progress-in-generating-face-images-of-non-existing-identities-using-GANs-model-and.jpg" alt="GAN">
+        </section>
+        <section id="primena">
+            <h2>Примена у Заштити Информационих Система</h2>
+            <p>Неуронске мреже имају бројне примене у области безбедности информационих система:</p>
+            <ul>
+                <li><strong>Детекција упада:</strong> Анализа мрежног саобраћаја у реалном времену за препознавање сумњивих активности.</li>
+                <li><strong>Класификација малвера:</strong> Аутоматско препознавање и класификација злонамерног софтвера.</li>
+                <li><strong>Аутентификација корисника:</strong> Препознавање образаца понашања за идентификацију корисника.</li>
+                <li><strong>Анализа рањивости:</strong> Идентификација потенцијалних рањивости у софтверу и системима.</li>
+                <li><strong>Форезичка анализа:</strong> Помоћ у истрази кiber инцидената кроз анализу дигиталних доказа.</li>
+            </ul>
+        </section>
+        <section id="dve-slike">
+
+            <img src="AA11C8XO.jpeg" alt="Malware detection">
+            <img src="mobileforensics_2019_1200x630.jpg" alt="Forensics">
+        </section>
+        <section id="bezbednost">
+            <h2>Безбедност Неуронских Мрежа</h2>
+            <p>Иако неуронске мреже пружају моћне алате за заштиту информационих система, и саме су изложене безбедносним ризицима:</p>
+            <ol>
+                <li><strong>Адверзаријски напади:</strong> Мале, намерно дизајниране промене улазних података које могу да наведу мрежу да напусти грешку.</li>
+                <li><strong>Иновација модела:</strong> Приступ где нападач може да добије информације о унутрашњој структури мреже.</li>
+                <li><strong>Отровање података:</strong> Убацивање лажних података у скуп за обуку како би се нарушила тачност модела.</li>
+            </ol>
+            <p>Заштита неуронских мрежа укључuje технике као што су редовна ажурирања, заштита података за обуку, и употреба техника отпорних на адверзаријске нападе.</p>
+        </section>
+        
+        
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>Неуронске Мреже - Заштита Информационих Система</p>
+            <p>Nemanja P. © 2025 - Сва права задржана</p>
+        </div>
+    </footer>
+</body>
+</html>
